@@ -15,10 +15,11 @@
         <img th:src="@{/images/logo.png}" style="width: 150px; height: auto;" />
         <a class="navbar-brand fw-bold" th:href="@{/}">Help Desk</a>
         <div class="navbar-nav">
-            <a class="nav-link active" th:href="@{/}">Главная</a>
-            <a class="nav-link" th:href="@{/about}">О нас</a>
-            <a class="nav-link" th:href="@{/contacts}">Контакты</a>
-            <a class="nav-link" th:href="@{/tickets}">Заявки</a>
+            <a class="nav-link" href="/">Главная</a>
+            <a class="nav-link" href="/about">О нас</a>
+            <a class="nav-link" href="/contacts">Контакты</a>
+            <a class="nav-link active" href="/tickets">Заявки</a>
+            <a class="nav-link active" href="/tickets/new">Создать заявку</a>
         </div>
     </div>
 </nav>
