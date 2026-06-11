@@ -15,7 +15,9 @@
       <a class="nav-link" href="/">Главная</a>
       <a class="nav-link" href="/about">О нас</a>
       <a class="nav-link" href="/contacts">Контакты</a>
-      <a class="nav-link active" href="/tickets">Заявки</a>
+      <a class="nav-link" href="/tickets">Заявки</a>
+      <a class="nav-link" href="/tickets/new">Создать заявку</a>
+      <a class="nav-link" th:href="@{/admin/tickets}">Админ-панель</a>
     </div>
   </div>
 </nav>
@@ -55,7 +57,7 @@
 <span class="badge text-bg-secondary"
       th:text="${ticket.status}">NEW</span>
             </td>
-            <td th:text="${ticket.createdAt}">2026-05-14T09:00</td>
+            <td th:text="${ticket.createdAt}">2026-05-14 09:00</td>
           </tr>
           </tbody>
         </table>
