@@ -18,14 +18,16 @@
             <a class="nav-link" href="/">Главная</a>
             <a class="nav-link" href="/about">О нас</a>
             <a class="nav-link" href="/contacts">Контакты</a>
-            <a class="nav-link active" href="/tickets">Заявки</a>
-            <a class="nav-link active" href="/tickets/new">Создать заявку</a>
+            <a class="nav-link" href="/tickets">Заявки</a>
+            <a class="nav-link" href="/tickets/new">Создать заявку</a>
+            <a class="nav-link" th:href="@{/admin/tickets}">Админ-панель</a>
         </div>
     </div>
 </nav>
 
 <main class="container py-5">
     <section class="hero-card p-5 rounded-4 border shadow-sm">
+
         <h1 class="display-5 fw-bold" th:text="${welcomeMessage}">
             Добро пожаловать
         </h1>
@@ -42,9 +44,15 @@
             <div class="card h-100 shadow-sm">
                 <div class="card-body">
                     <h2 class="h5" th:text="${feature}">Функция</h2>
-                    <p class="card-text text-muted">
+                    <p class="card-text text-muted"
+                       th:if="${feature != 'Админка'}">
                         Этот блок создан на основе данных, переданных из контроллера.
                     </p>
+                    <a class="btn btn-warning btn-lg"
+                       th:if="${feature == 'Админка'}"
+                       th:href="@{/login}">
+                        Войти как администратор
+                    </a>
                 </div>
             </div>
         </div>
